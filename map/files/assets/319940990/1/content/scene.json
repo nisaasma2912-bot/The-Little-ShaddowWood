@@ -1,0 +1,243 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "mesh_0",
+					"index": 0,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 1608,
+					"triangles": 536,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_1",
+					"index": 1,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 630,
+					"triangles": 210,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_2",
+					"index": 2,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 168,
+					"triangles": 56,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				""
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "dice-jail",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					1,
+					2
+				]
+			},
+			"1": {
+				"name": "body",
+				"parent": 0,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"2": {
+				"name": "door-mount",
+				"parent": 0,
+				"position": [
+					-0.0166,
+					0,
+					0.0203
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					3
+				]
+			},
+			"3": {
+				"name": "door",
+				"parent": 2,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					4,
+					5
+				]
+			},
+			"4": {
+				"name": "door-leaf",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 1,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"5": {
+				"name": "padlock",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					6
+				]
+			},
+			"6": {
+				"name": "padlock-body",
+				"parent": 5,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 2,
+						"materials": [
+							""
+						]
+					}
+				}
+			}
+		}
+	}
+}

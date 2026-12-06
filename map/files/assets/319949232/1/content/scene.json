@@ -1,0 +1,427 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "mesh_0",
+					"index": 0,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 1668,
+					"triangles": 556,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_1",
+					"index": 1,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 78,
+					"triangles": 26,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_2",
+					"index": 2,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 36,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_3",
+					"index": 3,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 36,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_4",
+					"index": 4,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 36,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_5",
+					"index": 5,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 36,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				""
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "roadside-farm-stand",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					1,
+					2
+				]
+			},
+			"1": {
+				"name": "stand-shell",
+				"parent": 0,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"2": {
+				"name": "shutter",
+				"parent": 0,
+				"position": [
+					0,
+					1.60509,
+					0.33
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					3,
+					4,
+					8
+				]
+			},
+			"3": {
+				"name": "shutter-leaf",
+				"parent": 2,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 1,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"4": {
+				"name": "stay-r",
+				"parent": 2,
+				"position": [
+					0.8,
+					-0.445095,
+					-0.09
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					5,
+					6
+				]
+			},
+			"5": {
+				"name": "stay-r-arm",
+				"parent": 4,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 2,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"6": {
+				"name": "stay-r-tail",
+				"parent": 4,
+				"position": [
+					0,
+					0.136255,
+					0.333218
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					7
+				]
+			},
+			"7": {
+				"name": "stay-r-tail-arm",
+				"parent": 6,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 3,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"8": {
+				"name": "stay-l",
+				"parent": 2,
+				"position": [
+					-0.8,
+					-0.445095,
+					-0.09
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					9,
+					10
+				]
+			},
+			"9": {
+				"name": "stay-l-arm",
+				"parent": 8,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 4,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"10": {
+				"name": "stay-l-tail",
+				"parent": 8,
+				"position": [
+					0,
+					0.136255,
+					0.333218
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					11
+				]
+			},
+			"11": {
+				"name": "stay-l-tail-arm",
+				"parent": 10,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 5,
+						"materials": [
+							""
+						]
+					}
+				}
+			}
+		}
+	}
+}

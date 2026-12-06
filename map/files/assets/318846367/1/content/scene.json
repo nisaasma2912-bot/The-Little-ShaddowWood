@@ -1,0 +1,79 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Jail_Cell",
+					"index": 0,
+					"meshes": 11,
+					"skinned": false,
+					"vertices": 4793,
+					"triangles": 3592,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Steel",
+				"Steel_Brushed",
+				"Steel_Dark",
+				"Bars",
+				"Concrete",
+				"Concrete_Wall",
+				"Glass",
+				"Black",
+				"Mattress_Orange",
+				"Pillow",
+				"Lamp"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Jail_Cell",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Steel",
+							"Steel_Brushed",
+							"Steel_Dark",
+							"Bars",
+							"Concrete",
+							"Concrete_Wall",
+							"Glass",
+							"Black",
+							"Mattress_Orange",
+							"Pillow",
+							"Lamp"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,703 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "mesh_0",
+					"index": 0,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 8361,
+					"triangles": 2787,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_1",
+					"index": 1,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 171,
+					"triangles": 57,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_2",
+					"index": 2,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 171,
+					"triangles": 57,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_3",
+					"index": 3,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 129,
+					"triangles": 43,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_4",
+					"index": 4,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 129,
+					"triangles": 43,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_5",
+					"index": 5,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 45,
+					"triangles": 15,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_6",
+					"index": 6,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 171,
+					"triangles": 57,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_7",
+					"index": 7,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 45,
+					"triangles": 15,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_8",
+					"index": 8,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 45,
+					"triangles": 15,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "mesh_9",
+					"index": 9,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 543,
+					"triangles": 181,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"COLOR": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				""
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "vine-pergola-run",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					1,
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18
+				]
+			},
+			"1": {
+				"name": "pergola",
+				"parent": 0,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"2": {
+				"name": "vine-tip-c1",
+				"parent": 0,
+				"position": [
+					1.45,
+					2.982,
+					1.72
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					3
+				]
+			},
+			"3": {
+				"name": "vine-tip-c1-mesh",
+				"parent": 2,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 1,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"4": {
+				"name": "vine-tip-c3",
+				"parent": 0,
+				"position": [
+					-1.62,
+					2.978,
+					-1.2
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					5
+				]
+			},
+			"5": {
+				"name": "vine-tip-c3-mesh",
+				"parent": 4,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 2,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"6": {
+				"name": "vine-tip-c2",
+				"parent": 0,
+				"position": [
+					0.42,
+					2.982,
+					-1.62
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					7
+				]
+			},
+			"7": {
+				"name": "vine-tip-c2-mesh",
+				"parent": 6,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 3,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"8": {
+				"name": "vine-tip-c4",
+				"parent": 0,
+				"position": [
+					1.55,
+					2.978,
+					-0.6
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					9
+				]
+			},
+			"9": {
+				"name": "vine-tip-c4-mesh",
+				"parent": 8,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 4,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"10": {
+				"name": "vine-tip-c5",
+				"parent": 0,
+				"position": [
+					0.95,
+					2.982,
+					0.95
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					11
+				]
+			},
+			"11": {
+				"name": "vine-tip-c5-mesh",
+				"parent": 10,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 5,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"12": {
+				"name": "vine-tip-c6",
+				"parent": 0,
+				"position": [
+					-0.2,
+					2.978,
+					-1.66
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					13
+				]
+			},
+			"13": {
+				"name": "vine-tip-c6-mesh",
+				"parent": 12,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 6,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"14": {
+				"name": "vine-tip-c7",
+				"parent": 0,
+				"position": [
+					1.6,
+					2.982,
+					-0.05
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					15
+				]
+			},
+			"15": {
+				"name": "vine-tip-c7-mesh",
+				"parent": 14,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 7,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"16": {
+				"name": "vine-tip-c8",
+				"parent": 0,
+				"position": [
+					1.42,
+					2.982,
+					-1.55
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					17
+				]
+			},
+			"17": {
+				"name": "vine-tip-c8-mesh",
+				"parent": 16,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 8,
+						"materials": [
+							""
+						]
+					}
+				}
+			},
+			"18": {
+				"name": "vine-tip-s1",
+				"parent": 0,
+				"position": [
+					-1.8,
+					1.45,
+					1.93
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					19
+				]
+			},
+			"19": {
+				"name": "vine-tip-s1-mesh",
+				"parent": 18,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 9,
+						"materials": [
+							""
+						]
+					}
+				}
+			}
+		}
+	}
+}

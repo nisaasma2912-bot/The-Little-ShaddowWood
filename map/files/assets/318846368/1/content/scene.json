@@ -1,0 +1,67 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Lantern_Bridge",
+					"index": 0,
+					"meshes": 5,
+					"skinned": false,
+					"vertices": 3510,
+					"triangles": 3494,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Stone",
+				"Stone_Trim",
+				"Iron",
+				"Lantern_Glow",
+				"Moss"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Lantern_Bridge",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Stone",
+							"Stone_Trim",
+							"Iron",
+							"Lantern_Glow",
+							"Moss"
+						]
+					}
+				}
+			}
+		}
+	}
+}

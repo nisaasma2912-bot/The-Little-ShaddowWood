@@ -1,0 +1,61 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Lawn_Tile",
+					"index": 0,
+					"meshes": 2,
+					"skinned": false,
+					"vertices": 52524,
+					"triangles": 37512,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Grass_Short",
+				"Soil"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Lawn_Tile",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Grass_Short",
+							"Soil"
+						]
+					}
+				}
+			}
+		}
+	}
+}

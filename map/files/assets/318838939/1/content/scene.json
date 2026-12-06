@@ -1,0 +1,6247 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Object_0",
+					"index": 0,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 135,
+					"triangles": 176,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_1",
+					"index": 1,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 202,
+					"triangles": 284,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_2",
+					"index": 2,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 261,
+					"triangles": 322,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_3",
+					"index": 3,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 2610,
+					"triangles": 1536,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_4",
+					"index": 4,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 130,
+					"triangles": 176,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_5",
+					"index": 5,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 130,
+					"triangles": 176,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_6",
+					"index": 6,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 130,
+					"triangles": 176,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_7",
+					"index": 7,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_8",
+					"index": 8,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_9",
+					"index": 9,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_10",
+					"index": 10,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_11",
+					"index": 11,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_12",
+					"index": 12,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_13",
+					"index": 13,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_14",
+					"index": 14,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_15",
+					"index": 15,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_16",
+					"index": 16,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_17",
+					"index": 17,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_18",
+					"index": 18,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_19",
+					"index": 19,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_20",
+					"index": 20,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_21",
+					"index": 21,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_22",
+					"index": 22,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_23",
+					"index": 23,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_24",
+					"index": 24,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_25",
+					"index": 25,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_26",
+					"index": 26,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_27",
+					"index": 27,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_28",
+					"index": 28,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_29",
+					"index": 29,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_30",
+					"index": 30,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_31",
+					"index": 31,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_32",
+					"index": 32,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_33",
+					"index": 33,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_34",
+					"index": 34,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_35",
+					"index": 35,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_36",
+					"index": 36,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_37",
+					"index": 37,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_38",
+					"index": 38,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_39",
+					"index": 39,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_40",
+					"index": 40,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_41",
+					"index": 41,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_42",
+					"index": 42,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_43",
+					"index": 43,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_44",
+					"index": 44,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_45",
+					"index": 45,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_46",
+					"index": 46,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_47",
+					"index": 47,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_48",
+					"index": 48,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_49",
+					"index": 49,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_50",
+					"index": 50,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_51",
+					"index": 51,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_52",
+					"index": 52,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_53",
+					"index": 53,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_54",
+					"index": 54,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_55",
+					"index": 55,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_56",
+					"index": 56,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_57",
+					"index": 57,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_58",
+					"index": 58,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_59",
+					"index": 59,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_60",
+					"index": 60,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_61",
+					"index": 61,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_62",
+					"index": 62,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_63",
+					"index": 63,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_64",
+					"index": 64,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_65",
+					"index": 65,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_66",
+					"index": 66,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_67",
+					"index": 67,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_68",
+					"index": 68,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_69",
+					"index": 69,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_70",
+					"index": 70,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_71",
+					"index": 71,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_72",
+					"index": 72,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_73",
+					"index": 73,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_74",
+					"index": 74,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_75",
+					"index": 75,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_76",
+					"index": 76,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_77",
+					"index": 77,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_78",
+					"index": 78,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_79",
+					"index": 79,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_80",
+					"index": 80,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_81",
+					"index": 81,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_82",
+					"index": 82,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_83",
+					"index": 83,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_84",
+					"index": 84,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 48,
+					"triangles": 92,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Wood__axe"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Sketchfab_model",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					-90,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					1
+				]
+			},
+			"1": {
+				"name": "root",
+				"parent": 0,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					2
+				]
+			},
+			"2": {
+				"name": "GLTF_SceneRootNode",
+				"parent": 1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					90,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					3,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20,
+					22,
+					24,
+					26,
+					28,
+					30,
+					43,
+					56,
+					69,
+					82,
+					95,
+					108,
+					121,
+					134,
+					147,
+					160,
+					173
+				]
+			},
+			"3": {
+				"name": "Rotational axis_0",
+				"parent": 2,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				]
+			},
+			"4": {
+				"name": "Wood stump_1",
+				"parent": 2,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					5
+				]
+			},
+			"5": {
+				"name": "Object_5",
+				"parent": 4,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"6": {
+				"name": "Axe handle_2",
+				"parent": 2,
+				"position": [
+					-0.108792,
+					2.31917,
+					0.0215974
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					0.5,
+					1,
+					0.5
+				],
+				"scaleCompensation": false,
+				"children": [
+					7
+				]
+			},
+			"7": {
+				"name": "Object_7",
+				"parent": 6,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 1,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"8": {
+				"name": "Axe Head_3",
+				"parent": 2,
+				"position": [
+					-0.108792,
+					2.31917,
+					0.0215974
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					0.5,
+					1,
+					0.5
+				],
+				"scaleCompensation": false,
+				"children": [
+					9
+				]
+			},
+			"9": {
+				"name": "Object_9",
+				"parent": 8,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 2,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"10": {
+				"name": "Grass area_4",
+				"parent": 2,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					11
+				]
+			},
+			"11": {
+				"name": "Object_11",
+				"parent": 10,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 3,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"12": {
+				"name": "Mushroom_5",
+				"parent": 2,
+				"position": [
+					-0.691121,
+					0.45995,
+					-1.05834
+				],
+				"rotation": [
+					15.3279,
+					-3.839e-08,
+					12.4643
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					13
+				]
+			},
+			"13": {
+				"name": "Object_13",
+				"parent": 12,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 4,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"14": {
+				"name": "Mushroom.001_6",
+				"parent": 2,
+				"position": [
+					-0.65137,
+					0.402868,
+					1.06943
+				],
+				"rotation": [
+					-13.1413,
+					-5.03299,
+					-3.90205
+				],
+				"scale": [
+					0.846513,
+					0.846513,
+					0.846513
+				],
+				"scaleCompensation": false,
+				"children": [
+					15
+				]
+			},
+			"15": {
+				"name": "Object_15",
+				"parent": 14,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 5,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"16": {
+				"name": "Mushroom.002_7",
+				"parent": 2,
+				"position": [
+					0.491379,
+					0.283638,
+					-1.13113
+				],
+				"rotation": [
+					32.5687,
+					53.285,
+					21.163
+				],
+				"scale": [
+					0.599352,
+					0.599352,
+					0.599352
+				],
+				"scaleCompensation": false,
+				"children": [
+					17
+				]
+			},
+			"17": {
+				"name": "Object_17",
+				"parent": 16,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 6,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"18": {
+				"name": "Grass Leaf_8",
+				"parent": 2,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					19
+				]
+			},
+			"19": {
+				"name": "Object_19",
+				"parent": 18,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 7,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"20": {
+				"name": "Grass Leaf.001_9",
+				"parent": 2,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					21
+				]
+			},
+			"21": {
+				"name": "Object_21",
+				"parent": 20,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 8,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"22": {
+				"name": "Grass Leaf.002_10",
+				"parent": 2,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					23
+				]
+			},
+			"23": {
+				"name": "Object_23",
+				"parent": 22,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 9,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"24": {
+				"name": "Grass Leaf.003_11",
+				"parent": 2,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					25
+				]
+			},
+			"25": {
+				"name": "Object_25",
+				"parent": 24,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 10,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"26": {
+				"name": "Grass Leaf.004_12",
+				"parent": 2,
+				"position": [
+					0.227029,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					27
+				]
+			},
+			"27": {
+				"name": "Object_27",
+				"parent": 26,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 11,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"28": {
+				"name": "Grass Leaf.005_13",
+				"parent": 2,
+				"position": [
+					0.427901,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					29
+				]
+			},
+			"29": {
+				"name": "Object_29",
+				"parent": 28,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 12,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"30": {
+				"name": "grass_20",
+				"parent": 2,
+				"position": [
+					1.13663,
+					0,
+					1.23883
+				],
+				"rotation": [
+					0,
+					89.5183,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					31,
+					33,
+					35,
+					37,
+					39,
+					41
+				]
+			},
+			"31": {
+				"name": "Grass Leaf_14",
+				"parent": 30,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					32
+				]
+			},
+			"32": {
+				"name": "Object_32",
+				"parent": 31,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 13,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"33": {
+				"name": "Grass Leaf.001_15",
+				"parent": 30,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					34
+				]
+			},
+			"34": {
+				"name": "Object_34",
+				"parent": 33,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 14,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"35": {
+				"name": "Grass Leaf.002_16",
+				"parent": 30,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					36
+				]
+			},
+			"36": {
+				"name": "Object_36",
+				"parent": 35,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 15,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"37": {
+				"name": "Grass Leaf.003_17",
+				"parent": 30,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					38
+				]
+			},
+			"38": {
+				"name": "Object_38",
+				"parent": 37,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 16,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"39": {
+				"name": "Grass Leaf.004_18",
+				"parent": 30,
+				"position": [
+					0.227029,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					40
+				]
+			},
+			"40": {
+				"name": "Object_40",
+				"parent": 39,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 17,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"41": {
+				"name": "Grass Leaf.005_19",
+				"parent": 30,
+				"position": [
+					0.427902,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					42
+				]
+			},
+			"42": {
+				"name": "Object_42",
+				"parent": 41,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 18,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"43": {
+				"name": "grass.001_27",
+				"parent": 2,
+				"position": [
+					0.47627,
+					0,
+					2.64831
+				],
+				"rotation": [
+					0,
+					60.2219,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					44,
+					46,
+					48,
+					50,
+					52,
+					54
+				]
+			},
+			"44": {
+				"name": "Grass Leaf_21",
+				"parent": 43,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					45
+				]
+			},
+			"45": {
+				"name": "Object_45",
+				"parent": 44,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 19,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"46": {
+				"name": "Grass Leaf.001_22",
+				"parent": 43,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					47
+				]
+			},
+			"47": {
+				"name": "Object_47",
+				"parent": 46,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 20,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"48": {
+				"name": "Grass Leaf.002_23",
+				"parent": 43,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					49
+				]
+			},
+			"49": {
+				"name": "Object_49",
+				"parent": 48,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 21,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"50": {
+				"name": "Grass Leaf.003_24",
+				"parent": 43,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					51
+				]
+			},
+			"51": {
+				"name": "Object_51",
+				"parent": 50,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 22,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"52": {
+				"name": "Grass Leaf.004_25",
+				"parent": 43,
+				"position": [
+					0.22703,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					53
+				]
+			},
+			"53": {
+				"name": "Object_53",
+				"parent": 52,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 23,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"54": {
+				"name": "Grass Leaf.005_26",
+				"parent": 43,
+				"position": [
+					0.427902,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					55
+				]
+			},
+			"55": {
+				"name": "Object_55",
+				"parent": 54,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 24,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"56": {
+				"name": "grass.002_34",
+				"parent": 2,
+				"position": [
+					-3.83767,
+					0,
+					1.27339
+				],
+				"rotation": [
+					0,
+					24.847,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					57,
+					59,
+					61,
+					63,
+					65,
+					67
+				]
+			},
+			"57": {
+				"name": "Grass Leaf_28",
+				"parent": 56,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					58
+				]
+			},
+			"58": {
+				"name": "Object_58",
+				"parent": 57,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 25,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"59": {
+				"name": "Grass Leaf.001_29",
+				"parent": 56,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					60
+				]
+			},
+			"60": {
+				"name": "Object_60",
+				"parent": 59,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 26,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"61": {
+				"name": "Grass Leaf.002_30",
+				"parent": 56,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					62
+				]
+			},
+			"62": {
+				"name": "Object_62",
+				"parent": 61,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 27,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"63": {
+				"name": "Grass Leaf.003_31",
+				"parent": 56,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					64
+				]
+			},
+			"64": {
+				"name": "Object_64",
+				"parent": 63,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 28,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"65": {
+				"name": "Grass Leaf.004_32",
+				"parent": 56,
+				"position": [
+					0.22703,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					66
+				]
+			},
+			"66": {
+				"name": "Object_66",
+				"parent": 65,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 29,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"67": {
+				"name": "Grass Leaf.005_33",
+				"parent": 56,
+				"position": [
+					0.427902,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					68
+				]
+			},
+			"68": {
+				"name": "Object_68",
+				"parent": 67,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 30,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"69": {
+				"name": "grass.003_41",
+				"parent": 2,
+				"position": [
+					-3.98114,
+					-0.046636,
+					-2.45951
+				],
+				"rotation": [
+					0,
+					-0.432278,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					70,
+					72,
+					74,
+					76,
+					78,
+					80
+				]
+			},
+			"70": {
+				"name": "Grass Leaf_35",
+				"parent": 69,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					71
+				]
+			},
+			"71": {
+				"name": "Object_71",
+				"parent": 70,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 31,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"72": {
+				"name": "Grass Leaf.001_36",
+				"parent": 69,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					73
+				]
+			},
+			"73": {
+				"name": "Object_73",
+				"parent": 72,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 32,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"74": {
+				"name": "Grass Leaf.002_37",
+				"parent": 69,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					75
+				]
+			},
+			"75": {
+				"name": "Object_75",
+				"parent": 74,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 33,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"76": {
+				"name": "Grass Leaf.003_38",
+				"parent": 69,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					77
+				]
+			},
+			"77": {
+				"name": "Object_77",
+				"parent": 76,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 34,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"78": {
+				"name": "Grass Leaf.004_39",
+				"parent": 69,
+				"position": [
+					0.22703,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					79
+				]
+			},
+			"79": {
+				"name": "Object_79",
+				"parent": 78,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 35,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"80": {
+				"name": "Grass Leaf.005_40",
+				"parent": 69,
+				"position": [
+					0.427902,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					81
+				]
+			},
+			"81": {
+				"name": "Object_81",
+				"parent": 80,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 36,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"82": {
+				"name": "grass.004_48",
+				"parent": 2,
+				"position": [
+					-1.80013,
+					-0.058911,
+					-4.80242
+				],
+				"rotation": [
+					0,
+					-26.3879,
+					0
+				],
+				"scale": [
+					1.43462,
+					1.43462,
+					1.43462
+				],
+				"scaleCompensation": false,
+				"children": [
+					83,
+					85,
+					87,
+					89,
+					91,
+					93
+				]
+			},
+			"83": {
+				"name": "Grass Leaf_42",
+				"parent": 82,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					84
+				]
+			},
+			"84": {
+				"name": "Object_84",
+				"parent": 83,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 37,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"85": {
+				"name": "Grass Leaf.001_43",
+				"parent": 82,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					86
+				]
+			},
+			"86": {
+				"name": "Object_86",
+				"parent": 85,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 38,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"87": {
+				"name": "Grass Leaf.002_44",
+				"parent": 82,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					88
+				]
+			},
+			"88": {
+				"name": "Object_88",
+				"parent": 87,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 39,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"89": {
+				"name": "Grass Leaf.003_45",
+				"parent": 82,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					90
+				]
+			},
+			"90": {
+				"name": "Object_90",
+				"parent": 89,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 40,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"91": {
+				"name": "Grass Leaf.004_46",
+				"parent": 82,
+				"position": [
+					0.227029,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					92
+				]
+			},
+			"92": {
+				"name": "Object_92",
+				"parent": 91,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 41,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"93": {
+				"name": "Grass Leaf.005_47",
+				"parent": 82,
+				"position": [
+					0.427901,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					94
+				]
+			},
+			"94": {
+				"name": "Object_94",
+				"parent": 93,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 42,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"95": {
+				"name": "grass.005_55",
+				"parent": 2,
+				"position": [
+					0.70755,
+					-0.058911,
+					-5.64792
+				],
+				"rotation": [
+					0,
+					7.36826,
+					0
+				],
+				"scale": [
+					1.43462,
+					1.43462,
+					1.43462
+				],
+				"scaleCompensation": false,
+				"children": [
+					96,
+					98,
+					100,
+					102,
+					104,
+					106
+				]
+			},
+			"96": {
+				"name": "Grass Leaf_49",
+				"parent": 95,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					97
+				]
+			},
+			"97": {
+				"name": "Object_97",
+				"parent": 96,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 43,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"98": {
+				"name": "Grass Leaf.001_50",
+				"parent": 95,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					99
+				]
+			},
+			"99": {
+				"name": "Object_99",
+				"parent": 98,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 44,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"100": {
+				"name": "Grass Leaf.002_51",
+				"parent": 95,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					101
+				]
+			},
+			"101": {
+				"name": "Object_101",
+				"parent": 100,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 45,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"102": {
+				"name": "Grass Leaf.003_52",
+				"parent": 95,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95508
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					103
+				]
+			},
+			"103": {
+				"name": "Object_103",
+				"parent": 102,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 46,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"104": {
+				"name": "Grass Leaf.004_53",
+				"parent": 95,
+				"position": [
+					0.227029,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					105
+				]
+			},
+			"105": {
+				"name": "Object_105",
+				"parent": 104,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 47,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"106": {
+				"name": "Grass Leaf.005_54",
+				"parent": 95,
+				"position": [
+					0.427901,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					107
+				]
+			},
+			"107": {
+				"name": "Object_107",
+				"parent": 106,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 48,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"108": {
+				"name": "grass.006_62",
+				"parent": 2,
+				"position": [
+					-1.68167,
+					0,
+					-2.13081
+				],
+				"rotation": [
+					0,
+					89.5183,
+					0
+				],
+				"scale": [
+					0.803504,
+					0.803504,
+					0.803504
+				],
+				"scaleCompensation": false,
+				"children": [
+					109,
+					111,
+					113,
+					115,
+					117,
+					119
+				]
+			},
+			"109": {
+				"name": "Grass Leaf_56",
+				"parent": 108,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					110
+				]
+			},
+			"110": {
+				"name": "Object_110",
+				"parent": 109,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 49,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"111": {
+				"name": "Grass Leaf.001_57",
+				"parent": 108,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					112
+				]
+			},
+			"112": {
+				"name": "Object_112",
+				"parent": 111,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 50,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"113": {
+				"name": "Grass Leaf.002_58",
+				"parent": 108,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					114
+				]
+			},
+			"114": {
+				"name": "Object_114",
+				"parent": 113,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 51,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"115": {
+				"name": "Grass Leaf.003_59",
+				"parent": 108,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					116
+				]
+			},
+			"116": {
+				"name": "Object_116",
+				"parent": 115,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 52,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"117": {
+				"name": "Grass Leaf.004_60",
+				"parent": 108,
+				"position": [
+					0.227029,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					118
+				]
+			},
+			"118": {
+				"name": "Object_118",
+				"parent": 117,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 53,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"119": {
+				"name": "Grass Leaf.005_61",
+				"parent": 108,
+				"position": [
+					0.427902,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					120
+				]
+			},
+			"120": {
+				"name": "Object_120",
+				"parent": 119,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 54,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"121": {
+				"name": "grass.007_69",
+				"parent": 2,
+				"position": [
+					-0.696433,
+					-0.037527,
+					0.661874
+				],
+				"rotation": [
+					0,
+					-41.122,
+					0
+				],
+				"scale": [
+					0.803504,
+					0.803504,
+					0.803504
+				],
+				"scaleCompensation": false,
+				"children": [
+					122,
+					124,
+					126,
+					128,
+					130,
+					132
+				]
+			},
+			"122": {
+				"name": "Grass Leaf_63",
+				"parent": 121,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					123
+				]
+			},
+			"123": {
+				"name": "Object_123",
+				"parent": 122,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 55,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"124": {
+				"name": "Grass Leaf.001_64",
+				"parent": 121,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14264,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					125
+				]
+			},
+			"125": {
+				"name": "Object_125",
+				"parent": 124,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 56,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"126": {
+				"name": "Grass Leaf.002_65",
+				"parent": 121,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					127
+				]
+			},
+			"127": {
+				"name": "Object_127",
+				"parent": 126,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 57,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"128": {
+				"name": "Grass Leaf.003_66",
+				"parent": 121,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					129
+				]
+			},
+			"129": {
+				"name": "Object_129",
+				"parent": 128,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 58,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"130": {
+				"name": "Grass Leaf.004_67",
+				"parent": 121,
+				"position": [
+					0.227029,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					131
+				]
+			},
+			"131": {
+				"name": "Object_131",
+				"parent": 130,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 59,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"132": {
+				"name": "Grass Leaf.005_68",
+				"parent": 121,
+				"position": [
+					0.427901,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					133
+				]
+			},
+			"133": {
+				"name": "Object_133",
+				"parent": 132,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 60,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"134": {
+				"name": "grass.008_76",
+				"parent": 2,
+				"position": [
+					-2.48329,
+					-0.058911,
+					-1.92262
+				],
+				"rotation": [
+					0,
+					-11.0028,
+					0
+				],
+				"scale": [
+					1.43462,
+					1.43462,
+					1.43462
+				],
+				"scaleCompensation": false,
+				"children": [
+					135,
+					137,
+					139,
+					141,
+					143,
+					145
+				]
+			},
+			"135": {
+				"name": "Grass Leaf_70",
+				"parent": 134,
+				"position": [
+					0.327145,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					136
+				]
+			},
+			"136": {
+				"name": "Object_136",
+				"parent": 135,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 61,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"137": {
+				"name": "Grass Leaf.001_71",
+				"parent": 134,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					138
+				]
+			},
+			"138": {
+				"name": "Object_138",
+				"parent": 137,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 62,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"139": {
+				"name": "Grass Leaf.002_72",
+				"parent": 134,
+				"position": [
+					0.428012,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					140
+				]
+			},
+			"140": {
+				"name": "Object_140",
+				"parent": 139,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 63,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"141": {
+				"name": "Grass Leaf.003_73",
+				"parent": 134,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					142
+				]
+			},
+			"142": {
+				"name": "Object_142",
+				"parent": 141,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 64,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"143": {
+				"name": "Grass Leaf.004_74",
+				"parent": 134,
+				"position": [
+					0.22703,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					144
+				]
+			},
+			"144": {
+				"name": "Object_144",
+				"parent": 143,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 65,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"145": {
+				"name": "Grass Leaf.005_75",
+				"parent": 134,
+				"position": [
+					0.427902,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					146
+				]
+			},
+			"146": {
+				"name": "Object_146",
+				"parent": 145,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 66,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"147": {
+				"name": "grass.009_83",
+				"parent": 2,
+				"position": [
+					2.5355,
+					-0.058911,
+					-3.74461
+				],
+				"rotation": [
+					0,
+					-11.0028,
+					0
+				],
+				"scale": [
+					1.43462,
+					1.43462,
+					1.43462
+				],
+				"scaleCompensation": false,
+				"children": [
+					148,
+					150,
+					152,
+					154,
+					156,
+					158
+				]
+			},
+			"148": {
+				"name": "Grass Leaf_77",
+				"parent": 147,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					149
+				]
+			},
+			"149": {
+				"name": "Object_149",
+				"parent": 148,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 67,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"150": {
+				"name": "Grass Leaf.001_78",
+				"parent": 147,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					151
+				]
+			},
+			"151": {
+				"name": "Object_151",
+				"parent": 150,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 68,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"152": {
+				"name": "Grass Leaf.002_79",
+				"parent": 147,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					153
+				]
+			},
+			"153": {
+				"name": "Object_153",
+				"parent": 152,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 69,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"154": {
+				"name": "Grass Leaf.003_80",
+				"parent": 147,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					155
+				]
+			},
+			"155": {
+				"name": "Object_155",
+				"parent": 154,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 70,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"156": {
+				"name": "Grass Leaf.004_81",
+				"parent": 147,
+				"position": [
+					0.227029,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					157
+				]
+			},
+			"157": {
+				"name": "Object_157",
+				"parent": 156,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 71,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"158": {
+				"name": "Grass Leaf.005_82",
+				"parent": 147,
+				"position": [
+					0.427901,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					159
+				]
+			},
+			"159": {
+				"name": "Object_159",
+				"parent": 158,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 72,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"160": {
+				"name": "grass.010_90",
+				"parent": 2,
+				"position": [
+					-1.9143,
+					-0.0589111,
+					-6.29454
+				],
+				"rotation": [
+					0,
+					1.60655,
+					0
+				],
+				"scale": [
+					1.43462,
+					1.43462,
+					1.43462
+				],
+				"scaleCompensation": false,
+				"children": [
+					161,
+					163,
+					165,
+					167,
+					169,
+					171
+				]
+			},
+			"161": {
+				"name": "Grass Leaf_84",
+				"parent": 160,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					162
+				]
+			},
+			"162": {
+				"name": "Object_162",
+				"parent": 161,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 73,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"163": {
+				"name": "Grass Leaf.001_85",
+				"parent": 160,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					164
+				]
+			},
+			"164": {
+				"name": "Object_164",
+				"parent": 163,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 74,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"165": {
+				"name": "Grass Leaf.002_86",
+				"parent": 160,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					166
+				]
+			},
+			"166": {
+				"name": "Object_166",
+				"parent": 165,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 75,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"167": {
+				"name": "Grass Leaf.003_87",
+				"parent": 160,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95508
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					168
+				]
+			},
+			"168": {
+				"name": "Object_168",
+				"parent": 167,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 76,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"169": {
+				"name": "Grass Leaf.004_88",
+				"parent": 160,
+				"position": [
+					0.227029,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					170
+				]
+			},
+			"170": {
+				"name": "Object_170",
+				"parent": 169,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 77,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"171": {
+				"name": "Grass Leaf.005_89",
+				"parent": 160,
+				"position": [
+					0.427901,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					172
+				]
+			},
+			"172": {
+				"name": "Object_172",
+				"parent": 171,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 78,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"173": {
+				"name": "grass.011_97",
+				"parent": 2,
+				"position": [
+					-0.405973,
+					0,
+					1.67129
+				],
+				"rotation": [
+					0,
+					1.68884,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					174,
+					176,
+					178,
+					180,
+					182,
+					184
+				]
+			},
+			"174": {
+				"name": "Grass Leaf_91",
+				"parent": 173,
+				"position": [
+					0.327144,
+					0.342002,
+					1.9581
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					175
+				]
+			},
+			"175": {
+				"name": "Object_175",
+				"parent": 174,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 79,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"176": {
+				"name": "Grass Leaf.001_92",
+				"parent": 173,
+				"position": [
+					0.335416,
+					0.2036,
+					2.15335
+				],
+				"rotation": [
+					180,
+					-3.14263,
+					180
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					177
+				]
+			},
+			"177": {
+				"name": "Object_177",
+				"parent": 176,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 80,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"178": {
+				"name": "Grass Leaf.002_93",
+				"parent": 173,
+				"position": [
+					0.428011,
+					0.22261,
+					1.96254
+				],
+				"rotation": [
+					0,
+					-52.9227,
+					0
+				],
+				"scale": [
+					0.668836,
+					0.668836,
+					0.668836
+				],
+				"scaleCompensation": false,
+				"children": [
+					179
+				]
+			},
+			"179": {
+				"name": "Object_179",
+				"parent": 178,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 81,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"180": {
+				"name": "Grass Leaf.003_94",
+				"parent": 173,
+				"position": [
+					0.257401,
+					0.198042,
+					1.95507
+				],
+				"rotation": [
+					0,
+					42.2405,
+					0
+				],
+				"scale": [
+					0.578426,
+					0.578426,
+					0.578426
+				],
+				"scaleCompensation": false,
+				"children": [
+					181
+				]
+			},
+			"181": {
+				"name": "Object_181",
+				"parent": 180,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 82,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"182": {
+				"name": "Grass Leaf.004_95",
+				"parent": 173,
+				"position": [
+					0.227029,
+					0.170282,
+					2.06775
+				],
+				"rotation": [
+					180,
+					64.995,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					183
+				]
+			},
+			"183": {
+				"name": "Object_183",
+				"parent": 182,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 83,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			},
+			"184": {
+				"name": "Grass Leaf.005_96",
+				"parent": 173,
+				"position": [
+					0.427901,
+					0.170282,
+					2.08232
+				],
+				"rotation": [
+					180,
+					-58.7148,
+					180
+				],
+				"scale": [
+					0.502297,
+					0.502297,
+					0.502297
+				],
+				"scaleCompensation": false,
+				"children": [
+					185
+				]
+			},
+			"185": {
+				"name": "Object_185",
+				"parent": 184,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 84,
+						"materials": [
+							"Wood__axe"
+						]
+					}
+				}
+			}
+		}
+	}
+}

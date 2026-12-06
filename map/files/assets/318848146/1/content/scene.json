@@ -1,0 +1,83 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Crooked_Wizard_Tower",
+					"index": 0,
+					"meshes": 13,
+					"skinned": false,
+					"vertices": 15893,
+					"triangles": 14034,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Iron",
+				"Brick",
+				"Masonry",
+				"Stone_Trim",
+				"Roof_Slate",
+				"Plaster",
+				"Timber",
+				"Door_Wood",
+				"Boards",
+				"Gold",
+				"Void",
+				"Window_Glow",
+				"Lantern_Glass"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Crooked_Wizard_Tower",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Iron",
+							"Brick",
+							"Masonry",
+							"Stone_Trim",
+							"Roof_Slate",
+							"Plaster",
+							"Timber",
+							"Door_Wood",
+							"Boards",
+							"Gold",
+							"Void",
+							"Window_Glow",
+							"Lantern_Glass"
+						]
+					}
+				}
+			}
+		}
+	}
+}

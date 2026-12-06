@@ -1,0 +1,66 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Jelly_Cap_Tree",
+					"index": 0,
+					"meshes": 5,
+					"skinned": false,
+					"vertices": 3070,
+					"triangles": 5428,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Soil_Alien",
+				"Skin_Magenta",
+				"Skin_Pale",
+				"Glow_Magenta",
+				"Jelly"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Jelly_Cap_Tree",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Soil_Alien",
+							"Skin_Magenta",
+							"Skin_Pale",
+							"Glow_Magenta",
+							"Jelly"
+						]
+					}
+				}
+			}
+		}
+	}
+}

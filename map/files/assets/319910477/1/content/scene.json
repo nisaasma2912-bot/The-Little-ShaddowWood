@@ -1,0 +1,8810 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Object_0",
+					"index": 0,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 93,
+					"triangles": 48,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_1",
+					"index": 1,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_2",
+					"index": 2,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_3",
+					"index": 3,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_4",
+					"index": 4,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_5",
+					"index": 5,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_6",
+					"index": 6,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_7",
+					"index": 7,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_8",
+					"index": 8,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_9",
+					"index": 9,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_10",
+					"index": 10,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_11",
+					"index": 11,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_12",
+					"index": 12,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_13",
+					"index": 13,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_14",
+					"index": 14,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_15",
+					"index": 15,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_16",
+					"index": 16,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_17",
+					"index": 17,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_18",
+					"index": 18,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_19",
+					"index": 19,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_20",
+					"index": 20,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 55,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_21",
+					"index": 21,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 55,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_22",
+					"index": 22,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 55,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_23",
+					"index": 23,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 55,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_24",
+					"index": 24,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 29,
+					"triangles": 10,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_25",
+					"index": 25,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 29,
+					"triangles": 10,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_26",
+					"index": 26,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 29,
+					"triangles": 10,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_27",
+					"index": 27,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 29,
+					"triangles": 10,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_28",
+					"index": 28,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 54,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_29",
+					"index": 29,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 54,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_30",
+					"index": 30,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 54,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_31",
+					"index": 31,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 54,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_32",
+					"index": 32,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 23,
+					"triangles": 8,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_33",
+					"index": 33,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 23,
+					"triangles": 8,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_34",
+					"index": 34,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 23,
+					"triangles": 8,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_35",
+					"index": 35,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 23,
+					"triangles": 8,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_36",
+					"index": 36,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 240,
+					"triangles": 80,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_37",
+					"index": 37,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 240,
+					"triangles": 80,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_38",
+					"index": 38,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 240,
+					"triangles": 80,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_39",
+					"index": 39,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 240,
+					"triangles": 80,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_40",
+					"index": 40,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_41",
+					"index": 41,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 18,
+					"triangles": 6,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_42",
+					"index": 42,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 18,
+					"triangles": 6,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_43",
+					"index": 43,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 18,
+					"triangles": 6,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_44",
+					"index": 44,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_45",
+					"index": 45,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_46",
+					"index": 46,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_47",
+					"index": 47,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_48",
+					"index": 48,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_49",
+					"index": 49,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_50",
+					"index": 50,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_51",
+					"index": 51,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_52",
+					"index": 52,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_53",
+					"index": 53,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_54",
+					"index": 54,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_55",
+					"index": 55,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_56",
+					"index": 56,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_57",
+					"index": 57,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_58",
+					"index": 58,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_59",
+					"index": 59,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_60",
+					"index": 60,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_61",
+					"index": 61,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 78,
+					"triangles": 120,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_62",
+					"index": 62,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_63",
+					"index": 63,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_64",
+					"index": 64,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_65",
+					"index": 65,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_66",
+					"index": 66,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_67",
+					"index": 67,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_68",
+					"index": 68,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_69",
+					"index": 69,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_70",
+					"index": 70,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_71",
+					"index": 71,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_72",
+					"index": 72,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_73",
+					"index": 73,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_74",
+					"index": 74,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_75",
+					"index": 75,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 82,
+					"triangles": 48,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_76",
+					"index": 76,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_77",
+					"index": 77,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_78",
+					"index": 78,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_79",
+					"index": 79,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_80",
+					"index": 80,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_81",
+					"index": 81,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_82",
+					"index": 82,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_83",
+					"index": 83,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_84",
+					"index": 84,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_85",
+					"index": 85,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_86",
+					"index": 86,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_87",
+					"index": 87,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_88",
+					"index": 88,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_89",
+					"index": 89,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_90",
+					"index": 90,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_91",
+					"index": 91,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_92",
+					"index": 92,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_93",
+					"index": 93,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 54,
+					"triangles": 28,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_94",
+					"index": 94,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 34,
+					"triangles": 24,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_95",
+					"index": 95,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 30,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_96",
+					"index": 96,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 53,
+					"triangles": 28,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_97",
+					"index": 97,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_98",
+					"index": 98,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 28,
+					"triangles": 10,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_99",
+					"index": 99,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 28,
+					"triangles": 10,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_100",
+					"index": 100,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 28,
+					"triangles": 10,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_101",
+					"index": 101,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 28,
+					"triangles": 10,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_102",
+					"index": 102,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 34,
+					"triangles": 24,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_103",
+					"index": 103,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 34,
+					"triangles": 24,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_104",
+					"index": 104,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 34,
+					"triangles": 24,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_105",
+					"index": 105,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 34,
+					"triangles": 24,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_106",
+					"index": 106,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 26,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_107",
+					"index": 107,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 54,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_108",
+					"index": 108,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 56,
+					"triangles": 32,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_109",
+					"index": 109,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 240,
+					"triangles": 80,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_110",
+					"index": 110,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 39,
+					"triangles": 16,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_111",
+					"index": 111,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_112",
+					"index": 112,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_113",
+					"index": 113,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_114",
+					"index": 114,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_115",
+					"index": 115,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_116",
+					"index": 116,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_117",
+					"index": 117,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_118",
+					"index": 118,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_119",
+					"index": 119,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_120",
+					"index": 120,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_121",
+					"index": 121,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 54,
+					"triangles": 28,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_122",
+					"index": 122,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 34,
+					"triangles": 24,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_123",
+					"index": 123,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 30,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_124",
+					"index": 124,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 53,
+					"triangles": 28,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_125",
+					"index": 125,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 24,
+					"triangles": 12,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Dark_Wood",
+				"Dark_Stone",
+				"Light_Stone",
+				"Warm_Stone",
+				"Gold_Emblem",
+				"Blue_Roof",
+				"Torch_Flame",
+				"Foundation_Stone",
+				"Gate_Wood",
+				"Arched_Window",
+				"Dark_Roof_Trim",
+				"RedPennant"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Sketchfab_model",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					-90,
+					-0,
+					0
+				],
+				"scale": [
+					1.66351,
+					1.66351,
+					1.66351
+				],
+				"scaleCompensation": false,
+				"children": [
+					1
+				]
+			},
+			"1": {
+				"name": "root",
+				"parent": 0,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					2
+				]
+			},
+			"2": {
+				"name": "GLTF_SceneRootNode",
+				"parent": 1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					90,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					3
+				]
+			},
+			"3": {
+				"name": "LowPolyCastleWithRedFlag_126",
+				"parent": 2,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20,
+					22,
+					24,
+					26,
+					28,
+					30,
+					32,
+					34,
+					36,
+					38,
+					40,
+					42,
+					44,
+					46,
+					48,
+					50,
+					52,
+					54,
+					56,
+					58,
+					60,
+					62,
+					64,
+					66,
+					68,
+					70,
+					72,
+					74,
+					76,
+					78,
+					80,
+					82,
+					84,
+					86,
+					88,
+					90,
+					92,
+					94,
+					96,
+					98,
+					100,
+					102,
+					104,
+					106,
+					108,
+					110,
+					112,
+					114,
+					116,
+					118,
+					120,
+					122,
+					124,
+					126,
+					128,
+					130,
+					132,
+					134,
+					136,
+					138,
+					140,
+					142,
+					144,
+					146,
+					148,
+					150,
+					152,
+					154,
+					156,
+					158,
+					160,
+					162,
+					164,
+					166,
+					168,
+					170,
+					172,
+					174,
+					176,
+					178,
+					180,
+					182,
+					184,
+					186,
+					188,
+					190,
+					192,
+					194,
+					196,
+					198,
+					200,
+					202,
+					204,
+					206,
+					208,
+					210,
+					212,
+					214,
+					216,
+					218,
+					220,
+					222,
+					224,
+					226,
+					228,
+					230,
+					232,
+					234,
+					236,
+					238,
+					240,
+					242,
+					244,
+					246,
+					248,
+					250,
+					252,
+					254
+				]
+			},
+			"4": {
+				"name": "Arched Gate_0",
+				"parent": 3,
+				"position": [
+					0,
+					0.43,
+					3.18
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					5
+				]
+			},
+			"5": {
+				"name": "Object_5",
+				"parent": 4,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Dark_Wood"
+						]
+					}
+				}
+			},
+			"6": {
+				"name": "Back Masonry Band_1",
+				"parent": 3,
+				"position": [
+					0,
+					0.82,
+					-2.84
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					7
+				]
+			},
+			"7": {
+				"name": "Object_7",
+				"parent": 6,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 1,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"8": {
+				"name": "Back Merlon 0_2",
+				"parent": 3,
+				"position": [
+					-2.75,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					9
+				]
+			},
+			"9": {
+				"name": "Object_9",
+				"parent": 8,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 2,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"10": {
+				"name": "Back Merlon 1_3",
+				"parent": 3,
+				"position": [
+					-2.14,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					11
+				]
+			},
+			"11": {
+				"name": "Object_11",
+				"parent": 10,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 3,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"12": {
+				"name": "Back Merlon 10_4",
+				"parent": 3,
+				"position": [
+					3.35,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					13
+				]
+			},
+			"13": {
+				"name": "Object_13",
+				"parent": 12,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 4,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"14": {
+				"name": "Back Merlon 2_5",
+				"parent": 3,
+				"position": [
+					-1.53,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					15
+				]
+			},
+			"15": {
+				"name": "Object_15",
+				"parent": 14,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 5,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"16": {
+				"name": "Back Merlon 3_6",
+				"parent": 3,
+				"position": [
+					-0.92,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					17
+				]
+			},
+			"17": {
+				"name": "Object_17",
+				"parent": 16,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 6,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"18": {
+				"name": "Back Merlon 4_7",
+				"parent": 3,
+				"position": [
+					-0.31,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					19
+				]
+			},
+			"19": {
+				"name": "Object_19",
+				"parent": 18,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 7,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"20": {
+				"name": "Back Merlon 5_8",
+				"parent": 3,
+				"position": [
+					0.3,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					21
+				]
+			},
+			"21": {
+				"name": "Object_21",
+				"parent": 20,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 8,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"22": {
+				"name": "Back Merlon 6_9",
+				"parent": 3,
+				"position": [
+					0.91,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					23
+				]
+			},
+			"23": {
+				"name": "Object_23",
+				"parent": 22,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 9,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"24": {
+				"name": "Back Merlon 7_10",
+				"parent": 3,
+				"position": [
+					1.52,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					25
+				]
+			},
+			"25": {
+				"name": "Object_25",
+				"parent": 24,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 10,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"26": {
+				"name": "Back Merlon 8_11",
+				"parent": 3,
+				"position": [
+					2.13,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					27
+				]
+			},
+			"27": {
+				"name": "Object_27",
+				"parent": 26,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 11,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"28": {
+				"name": "Back Merlon 9_12",
+				"parent": 3,
+				"position": [
+					2.74,
+					3.48,
+					-2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					29
+				]
+			},
+			"29": {
+				"name": "Object_29",
+				"parent": 28,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 12,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"30": {
+				"name": "Back Parapet_13",
+				"parent": 3,
+				"position": [
+					0,
+					3.02,
+					-2.93
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					31
+				]
+			},
+			"31": {
+				"name": "Object_31",
+				"parent": 30,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 13,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"32": {
+				"name": "Back Wall_14",
+				"parent": 3,
+				"position": [
+					0,
+					1.625,
+					-2.82
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					33
+				]
+			},
+			"33": {
+				"name": "Object_33",
+				"parent": 32,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 14,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"34": {
+				"name": "Central Keep_15",
+				"parent": 3,
+				"position": [
+					0,
+					2.58424,
+					-1.68
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					2.79679,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					35
+				]
+			},
+			"35": {
+				"name": "Object_35",
+				"parent": 34,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 15,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"36": {
+				"name": "Corner Buttress -1 -1_16",
+				"parent": 3,
+				"position": [
+					-2.63,
+					1.73,
+					-2.63
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					37
+				]
+			},
+			"37": {
+				"name": "Object_37",
+				"parent": 36,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 16,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"38": {
+				"name": "Corner Buttress -1 1_17",
+				"parent": 3,
+				"position": [
+					-2.63,
+					1.73,
+					2.63
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					39
+				]
+			},
+			"39": {
+				"name": "Object_39",
+				"parent": 38,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 17,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"40": {
+				"name": "Corner Buttress 1 -1_18",
+				"parent": 3,
+				"position": [
+					2.63,
+					1.73,
+					-2.63
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					41
+				]
+			},
+			"41": {
+				"name": "Object_41",
+				"parent": 40,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 18,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"42": {
+				"name": "Corner Buttress 1 1_19",
+				"parent": 3,
+				"position": [
+					2.63,
+					1.73,
+					2.63
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					43
+				]
+			},
+			"43": {
+				"name": "Object_43",
+				"parent": 42,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 19,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"44": {
+				"name": "Corner Tower -1 -1_20",
+				"parent": 3,
+				"position": [
+					-2.66,
+					2.12,
+					-2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					45
+				]
+			},
+			"45": {
+				"name": "Object_45",
+				"parent": 44,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 20,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"46": {
+				"name": "Corner Tower -1 1_21",
+				"parent": 3,
+				"position": [
+					-2.66,
+					2.12,
+					2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					47
+				]
+			},
+			"47": {
+				"name": "Object_47",
+				"parent": 46,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 21,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"48": {
+				"name": "Corner Tower 1 -1_22",
+				"parent": 3,
+				"position": [
+					2.66,
+					2.12,
+					-2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					49
+				]
+			},
+			"49": {
+				"name": "Object_49",
+				"parent": 48,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 22,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"50": {
+				"name": "Corner Tower 1 1_23",
+				"parent": 3,
+				"position": [
+					2.66,
+					2.12,
+					2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					51
+				]
+			},
+			"51": {
+				"name": "Object_51",
+				"parent": 50,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 23,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"52": {
+				"name": "Corner Tower Finial -1 -1_24",
+				"parent": 3,
+				"position": [
+					-2.66,
+					4.78152,
+					-2.66
+				],
+				"rotation": [
+					0,
+					45,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					53
+				]
+			},
+			"53": {
+				"name": "Object_53",
+				"parent": 52,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 24,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"54": {
+				"name": "Corner Tower Finial -1 1_25",
+				"parent": 3,
+				"position": [
+					-2.66,
+					4.78152,
+					2.66
+				],
+				"rotation": [
+					0,
+					45,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					55
+				]
+			},
+			"55": {
+				"name": "Object_55",
+				"parent": 54,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 25,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"56": {
+				"name": "Corner Tower Finial 1 -1_26",
+				"parent": 3,
+				"position": [
+					2.66,
+					4.78152,
+					-2.66
+				],
+				"rotation": [
+					0,
+					45,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					57
+				]
+			},
+			"57": {
+				"name": "Object_57",
+				"parent": 56,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 26,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"58": {
+				"name": "Corner Tower Finial 1 1_27",
+				"parent": 3,
+				"position": [
+					2.66,
+					4.78152,
+					2.66
+				],
+				"rotation": [
+					0,
+					45,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					59
+				]
+			},
+			"59": {
+				"name": "Object_59",
+				"parent": 58,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 27,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"60": {
+				"name": "Corner Tower Rim -1 -1_28",
+				"parent": 3,
+				"position": [
+					-2.66,
+					3.86,
+					-2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					61
+				]
+			},
+			"61": {
+				"name": "Object_61",
+				"parent": 60,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 28,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"62": {
+				"name": "Corner Tower Rim -1 1_29",
+				"parent": 3,
+				"position": [
+					-2.66,
+					3.86,
+					2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					63
+				]
+			},
+			"63": {
+				"name": "Object_63",
+				"parent": 62,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 29,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"64": {
+				"name": "Corner Tower Rim 1 -1_30",
+				"parent": 3,
+				"position": [
+					2.66,
+					3.86,
+					-2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					65
+				]
+			},
+			"65": {
+				"name": "Object_65",
+				"parent": 64,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 30,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"66": {
+				"name": "Corner Tower Rim 1 1_31",
+				"parent": 3,
+				"position": [
+					2.66,
+					3.86,
+					2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					67
+				]
+			},
+			"67": {
+				"name": "Object_67",
+				"parent": 66,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 31,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"68": {
+				"name": "Corner Tower Roof -1 -1_32",
+				"parent": 3,
+				"position": [
+					-2.66,
+					4.31,
+					-2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					69
+				]
+			},
+			"69": {
+				"name": "Object_69",
+				"parent": 68,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 32,
+						"materials": [
+							"Blue_Roof"
+						]
+					}
+				}
+			},
+			"70": {
+				"name": "Corner Tower Roof -1 1_33",
+				"parent": 3,
+				"position": [
+					-2.66,
+					4.31,
+					2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					71
+				]
+			},
+			"71": {
+				"name": "Object_71",
+				"parent": 70,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 33,
+						"materials": [
+							"Blue_Roof"
+						]
+					}
+				}
+			},
+			"72": {
+				"name": "Corner Tower Roof 1 -1_34",
+				"parent": 3,
+				"position": [
+					2.66,
+					4.31,
+					-2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					73
+				]
+			},
+			"73": {
+				"name": "Object_73",
+				"parent": 72,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 34,
+						"materials": [
+							"Blue_Roof"
+						]
+					}
+				}
+			},
+			"74": {
+				"name": "Corner Tower Roof 1 1_35",
+				"parent": 3,
+				"position": [
+					2.66,
+					4.31,
+					2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					75
+				]
+			},
+			"75": {
+				"name": "Object_75",
+				"parent": 74,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 35,
+						"materials": [
+							"Blue_Roof"
+						]
+					}
+				}
+			},
+			"76": {
+				"name": "Corner Tower Spark -1 -1_36",
+				"parent": 3,
+				"position": [
+					-2.66,
+					4.98152,
+					-2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					77
+				]
+			},
+			"77": {
+				"name": "Object_77",
+				"parent": 76,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 36,
+						"materials": [
+							"Torch_Flame"
+						]
+					}
+				}
+			},
+			"78": {
+				"name": "Corner Tower Spark -1 1_37",
+				"parent": 3,
+				"position": [
+					-2.66,
+					4.98152,
+					2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					79
+				]
+			},
+			"79": {
+				"name": "Object_79",
+				"parent": 78,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 37,
+						"materials": [
+							"Torch_Flame"
+						]
+					}
+				}
+			},
+			"80": {
+				"name": "Corner Tower Spark 1 -1_38",
+				"parent": 3,
+				"position": [
+					2.66,
+					4.98152,
+					-2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					81
+				]
+			},
+			"81": {
+				"name": "Object_81",
+				"parent": 80,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 38,
+						"materials": [
+							"Torch_Flame"
+						]
+					}
+				}
+			},
+			"82": {
+				"name": "Corner Tower Spark 1 1_39",
+				"parent": 3,
+				"position": [
+					2.66,
+					4.98152,
+					2.66
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					83
+				]
+			},
+			"83": {
+				"name": "Object_83",
+				"parent": 82,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 39,
+						"materials": [
+							"Torch_Flame"
+						]
+					}
+				}
+			},
+			"84": {
+				"name": "Crown Base_40",
+				"parent": 3,
+				"position": [
+					0,
+					6.52298,
+					-1.49098
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					85
+				]
+			},
+			"85": {
+				"name": "Object_85",
+				"parent": 84,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 40,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"86": {
+				"name": "Crown Spike 0_41",
+				"parent": 3,
+				"position": [
+					-0.23,
+					6.71298,
+					-1.48098
+				],
+				"rotation": [
+					0,
+					0,
+					-31.5127
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					87
+				]
+			},
+			"87": {
+				"name": "Object_87",
+				"parent": 86,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 41,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"88": {
+				"name": "Crown Spike 1_42",
+				"parent": 3,
+				"position": [
+					0,
+					6.71298,
+					-1.48098
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					89
+				]
+			},
+			"89": {
+				"name": "Object_89",
+				"parent": 88,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 42,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"90": {
+				"name": "Crown Spike 2_43",
+				"parent": 3,
+				"position": [
+					0.23,
+					6.71298,
+					-1.48098
+				],
+				"rotation": [
+					0,
+					-0,
+					31.5127
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					91
+				]
+			},
+			"91": {
+				"name": "Object_91",
+				"parent": 90,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 43,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"92": {
+				"name": "Foundation Plinth_44",
+				"parent": 3,
+				"position": [
+					0,
+					0.19,
+					0
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					93
+				]
+			},
+			"93": {
+				"name": "Object_93",
+				"parent": 92,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 44,
+						"materials": [
+							"Foundation_Stone"
+						]
+					}
+				}
+			},
+			"94": {
+				"name": "Front Masonry Band_45",
+				"parent": 3,
+				"position": [
+					-2.05,
+					0.82,
+					2.84
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					95
+				]
+			},
+			"95": {
+				"name": "Object_95",
+				"parent": 94,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 45,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"96": {
+				"name": "Front Masonry Band.001_46",
+				"parent": 3,
+				"position": [
+					2.05,
+					0.82,
+					2.84
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					97
+				]
+			},
+			"97": {
+				"name": "Object_97",
+				"parent": 96,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 46,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"98": {
+				"name": "Front Merlon 0_47",
+				"parent": 3,
+				"position": [
+					-2.75,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					99
+				]
+			},
+			"99": {
+				"name": "Object_99",
+				"parent": 98,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 47,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"100": {
+				"name": "Front Merlon 1_48",
+				"parent": 3,
+				"position": [
+					-2.14,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					101
+				]
+			},
+			"101": {
+				"name": "Object_101",
+				"parent": 100,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 48,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"102": {
+				"name": "Front Merlon 10_49",
+				"parent": 3,
+				"position": [
+					3.35,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					103
+				]
+			},
+			"103": {
+				"name": "Object_103",
+				"parent": 102,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 49,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"104": {
+				"name": "Front Merlon 2_50",
+				"parent": 3,
+				"position": [
+					-1.53,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					105
+				]
+			},
+			"105": {
+				"name": "Object_105",
+				"parent": 104,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 50,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"106": {
+				"name": "Front Merlon 3_51",
+				"parent": 3,
+				"position": [
+					-0.92,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					107
+				]
+			},
+			"107": {
+				"name": "Object_107",
+				"parent": 106,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 51,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"108": {
+				"name": "Front Merlon 4_52",
+				"parent": 3,
+				"position": [
+					-0.31,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					109
+				]
+			},
+			"109": {
+				"name": "Object_109",
+				"parent": 108,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 52,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"110": {
+				"name": "Front Merlon 5_53",
+				"parent": 3,
+				"position": [
+					0.3,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					111
+				]
+			},
+			"111": {
+				"name": "Object_111",
+				"parent": 110,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 53,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"112": {
+				"name": "Front Merlon 6_54",
+				"parent": 3,
+				"position": [
+					0.91,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					113
+				]
+			},
+			"113": {
+				"name": "Object_113",
+				"parent": 112,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 54,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"114": {
+				"name": "Front Merlon 7_55",
+				"parent": 3,
+				"position": [
+					1.52,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					115
+				]
+			},
+			"115": {
+				"name": "Object_115",
+				"parent": 114,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 55,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"116": {
+				"name": "Front Merlon 8_56",
+				"parent": 3,
+				"position": [
+					2.13,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					117
+				]
+			},
+			"117": {
+				"name": "Object_117",
+				"parent": 116,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 56,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"118": {
+				"name": "Front Merlon 9_57",
+				"parent": 3,
+				"position": [
+					2.74,
+					3.48,
+					2.94
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					119
+				]
+			},
+			"119": {
+				"name": "Object_119",
+				"parent": 118,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 57,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"120": {
+				"name": "Front Parapet_58",
+				"parent": 3,
+				"position": [
+					0,
+					3.02,
+					2.93
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					121
+				]
+			},
+			"121": {
+				"name": "Object_121",
+				"parent": 120,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 58,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"122": {
+				"name": "Front Wall Left_59",
+				"parent": 3,
+				"position": [
+					-2.05,
+					1.625,
+					2.82
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					123
+				]
+			},
+			"123": {
+				"name": "Object_123",
+				"parent": 122,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 59,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"124": {
+				"name": "Front Wall Right_60",
+				"parent": 3,
+				"position": [
+					2.05,
+					1.625,
+					2.82
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					125
+				]
+			},
+			"125": {
+				"name": "Object_125",
+				"parent": 124,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 60,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			},
+			"126": {
+				"name": "Gate Frame Arch_61",
+				"parent": 3,
+				"position": [
+					0,
+					2.31,
+					3.27
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					127
+				]
+			},
+			"127": {
+				"name": "Object_127",
+				"parent": 126,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 61,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"128": {
+				"name": "Gate Frame Left_62",
+				"parent": 3,
+				"position": [
+					-0.91,
+					1.42,
+					3.27
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					129
+				]
+			},
+			"129": {
+				"name": "Object_129",
+				"parent": 128,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 62,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"130": {
+				"name": "Gate Frame Right_63",
+				"parent": 3,
+				"position": [
+					0.91,
+					1.42,
+					3.27
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					131
+				]
+			},
+			"131": {
+				"name": "Object_131",
+				"parent": 130,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 63,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"132": {
+				"name": "Gate Handle_64",
+				"parent": 3,
+				"position": [
+					0.58,
+					1.25,
+					3.44
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					133
+				]
+			},
+			"133": {
+				"name": "Object_133",
+				"parent": 132,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 64,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"134": {
+				"name": "Gate Hinge 0.75_65",
+				"parent": 3,
+				"position": [
+					-0.63,
+					0.75,
+					3.42
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					135
+				]
+			},
+			"135": {
+				"name": "Object_135",
+				"parent": 134,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 65,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"136": {
+				"name": "Gate Hinge 1.45_66",
+				"parent": 3,
+				"position": [
+					-0.63,
+					1.45,
+					3.42
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					137
+				]
+			},
+			"137": {
+				"name": "Object_137",
+				"parent": 136,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 66,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"138": {
+				"name": "Gate Plank 1_67",
+				"parent": 3,
+				"position": [
+					-0.66,
+					0.98,
+					3.365
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					139
+				]
+			},
+			"139": {
+				"name": "Object_139",
+				"parent": 138,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 67,
+						"materials": [
+							"Gate_Wood"
+						]
+					}
+				}
+			},
+			"140": {
+				"name": "Gate Plank 2_68",
+				"parent": 3,
+				"position": [
+					-0.44,
+					0.98,
+					3.365
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					141
+				]
+			},
+			"141": {
+				"name": "Object_141",
+				"parent": 140,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 68,
+						"materials": [
+							"Gate_Wood"
+						]
+					}
+				}
+			},
+			"142": {
+				"name": "Gate Plank 3_69",
+				"parent": 3,
+				"position": [
+					-0.22,
+					0.98,
+					3.365
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					143
+				]
+			},
+			"143": {
+				"name": "Object_143",
+				"parent": 142,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 69,
+						"materials": [
+							"Gate_Wood"
+						]
+					}
+				}
+			},
+			"144": {
+				"name": "Gate Plank 4_70",
+				"parent": 3,
+				"position": [
+					0,
+					0.98,
+					3.365
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					145
+				]
+			},
+			"145": {
+				"name": "Object_145",
+				"parent": 144,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 70,
+						"materials": [
+							"Gate_Wood"
+						]
+					}
+				}
+			},
+			"146": {
+				"name": "Gate Plank 5_71",
+				"parent": 3,
+				"position": [
+					0.22,
+					0.98,
+					3.365
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					147
+				]
+			},
+			"147": {
+				"name": "Object_147",
+				"parent": 146,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 71,
+						"materials": [
+							"Gate_Wood"
+						]
+					}
+				}
+			},
+			"148": {
+				"name": "Gate Plank 6_72",
+				"parent": 3,
+				"position": [
+					0.44,
+					0.98,
+					3.365
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					149
+				]
+			},
+			"149": {
+				"name": "Object_149",
+				"parent": 148,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 72,
+						"materials": [
+							"Gate_Wood"
+						]
+					}
+				}
+			},
+			"150": {
+				"name": "Gate Plank 7_73",
+				"parent": 3,
+				"position": [
+					0.66,
+					0.98,
+					3.365
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					151
+				]
+			},
+			"151": {
+				"name": "Object_151",
+				"parent": 150,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 73,
+						"materials": [
+							"Gate_Wood"
+						]
+					}
+				}
+			},
+			"152": {
+				"name": "Gate Threshold_74",
+				"parent": 3,
+				"position": [
+					0,
+					0.48,
+					3.32
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					153
+				]
+			},
+			"153": {
+				"name": "Object_153",
+				"parent": 152,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 74,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"154": {
+				"name": "Gold Emblem Disc_75",
+				"parent": 3,
+				"position": [
+					0,
+					6.64298,
+					-1.55598
+				],
+				"rotation": [
+					90,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					155
+				]
+			},
+			"155": {
+				"name": "Object_155",
+				"parent": 154,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 75,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"156": {
+				"name": "Keep Front Window_76",
+				"parent": 3,
+				"position": [
+					0,
+					4.28,
+					-0.84
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					157
+				]
+			},
+			"157": {
+				"name": "Object_157",
+				"parent": 156,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 76,
+						"materials": [
+							"Arched_Window"
+						]
+					}
+				}
+			},
+			"158": {
+				"name": "Keep Roof_77",
+				"parent": 3,
+				"position": [
+					0,
+					5.08,
+					-1.68
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					159
+				]
+			},
+			"159": {
+				"name": "Object_159",
+				"parent": 158,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 77,
+						"materials": [
+							"Blue_Roof"
+						]
+					}
+				}
+			},
+			"160": {
+				"name": "Keep Roof Lip_78",
+				"parent": 3,
+				"position": [
+					0,
+					4.88,
+					-1.68
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					161
+				]
+			},
+			"161": {
+				"name": "Object_161",
+				"parent": 160,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 78,
+						"materials": [
+							"Dark_Roof_Trim"
+						]
+					}
+				}
+			},
+			"162": {
+				"name": "Keep Roof Seam Horizontal_79",
+				"parent": 3,
+				"position": [
+					0,
+					5.32,
+					-1.15
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					163
+				]
+			},
+			"163": {
+				"name": "Object_163",
+				"parent": 162,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 79,
+						"materials": [
+							"Dark_Roof_Trim"
+						]
+					}
+				}
+			},
+			"164": {
+				"name": "Keep Roof Seam Vertical_80",
+				"parent": 3,
+				"position": [
+					-0.45,
+					5.32,
+					-1.68
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					165
+				]
+			},
+			"165": {
+				"name": "Object_165",
+				"parent": 164,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 80,
+						"materials": [
+							"Dark_Roof_Trim"
+						]
+					}
+				}
+			},
+			"166": {
+				"name": "Keep Roof Seam Vertical.001_81",
+				"parent": 3,
+				"position": [
+					0.45,
+					5.32,
+					-1.68
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					167
+				]
+			},
+			"167": {
+				"name": "Object_167",
+				"parent": 166,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 81,
+						"materials": [
+							"Dark_Roof_Trim"
+						]
+					}
+				}
+			},
+			"168": {
+				"name": "Keep Window Sill_82",
+				"parent": 3,
+				"position": [
+					0,
+					3.94,
+					-0.78
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					169
+				]
+			},
+			"169": {
+				"name": "Object_169",
+				"parent": 168,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 82,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"170": {
+				"name": "Left Masonry Band_83",
+				"parent": 3,
+				"position": [
+					-2.84,
+					0.82,
+					0
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					171
+				]
+			},
+			"171": {
+				"name": "Object_171",
+				"parent": 170,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 83,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"172": {
+				"name": "Left Merlon 0_84",
+				"parent": 3,
+				"position": [
+					-3.04,
+					3.48,
+					-2.3
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					173
+				]
+			},
+			"173": {
+				"name": "Object_173",
+				"parent": 172,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 84,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"174": {
+				"name": "Left Merlon 1_85",
+				"parent": 3,
+				"position": [
+					-3.04,
+					3.48,
+					-1.59
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					175
+				]
+			},
+			"175": {
+				"name": "Object_175",
+				"parent": 174,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 85,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"176": {
+				"name": "Left Merlon 2_86",
+				"parent": 3,
+				"position": [
+					-3.04,
+					3.48,
+					-0.88
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					177
+				]
+			},
+			"177": {
+				"name": "Object_177",
+				"parent": 176,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 86,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"178": {
+				"name": "Left Merlon 3_87",
+				"parent": 3,
+				"position": [
+					-3.04,
+					3.48,
+					-0.17
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					179
+				]
+			},
+			"179": {
+				"name": "Object_179",
+				"parent": 178,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 87,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"180": {
+				"name": "Left Merlon 4_88",
+				"parent": 3,
+				"position": [
+					-3.04,
+					3.48,
+					0.54
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					181
+				]
+			},
+			"181": {
+				"name": "Object_181",
+				"parent": 180,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 88,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"182": {
+				"name": "Left Merlon 5_89",
+				"parent": 3,
+				"position": [
+					-3.04,
+					3.48,
+					1.25
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					183
+				]
+			},
+			"183": {
+				"name": "Object_183",
+				"parent": 182,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 89,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"184": {
+				"name": "Left Merlon 6_90",
+				"parent": 3,
+				"position": [
+					-3.04,
+					3.48,
+					1.96
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					185
+				]
+			},
+			"185": {
+				"name": "Object_185",
+				"parent": 184,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 90,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"186": {
+				"name": "Left Merlon 7_91",
+				"parent": 3,
+				"position": [
+					-3.04,
+					3.48,
+					2.67
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					187
+				]
+			},
+			"187": {
+				"name": "Object_187",
+				"parent": 186,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 91,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"188": {
+				"name": "Left Parapet_92",
+				"parent": 3,
+				"position": [
+					-3.05,
+					3.02,
+					0
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					189
+				]
+			},
+			"189": {
+				"name": "Object_189",
+				"parent": 188,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 92,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"190": {
+				"name": "Left Torch Bowl_93",
+				"parent": 3,
+				"position": [
+					-1.65,
+					2.02,
+					3.38
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					191
+				]
+			},
+			"191": {
+				"name": "Object_191",
+				"parent": 190,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 93,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"192": {
+				"name": "Left Torch Bracket_94",
+				"parent": 3,
+				"position": [
+					-1.65,
+					1.12,
+					3.38
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					193
+				]
+			},
+			"193": {
+				"name": "Object_193",
+				"parent": 192,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 94,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"194": {
+				"name": "Left Torch Flame_95",
+				"parent": 3,
+				"position": [
+					-1.65,
+					2.36,
+					3.38
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					195
+				]
+			},
+			"195": {
+				"name": "Object_195",
+				"parent": 194,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 95,
+						"materials": [
+							"Torch_Flame"
+						]
+					}
+				}
+			},
+			"196": {
+				"name": "Left Torch Handle_96",
+				"parent": 3,
+				"position": [
+					-1.65,
+					1.58,
+					3.38
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					197
+				]
+			},
+			"197": {
+				"name": "Object_197",
+				"parent": 196,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 96,
+						"materials": [
+							"Dark_Wood"
+						]
+					}
+				}
+			},
+			"198": {
+				"name": "Left Wall_97",
+				"parent": 3,
+				"position": [
+					-2.82,
+					1.625,
+					0
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					199
+				]
+			},
+			"199": {
+				"name": "Object_199",
+				"parent": 198,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 97,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"200": {
+				"name": "Parapet Finial -1 -1_98",
+				"parent": 3,
+				"position": [
+					-2.8,
+					3.55,
+					-2.8
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					201
+				]
+			},
+			"201": {
+				"name": "Object_201",
+				"parent": 200,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 98,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"202": {
+				"name": "Parapet Finial -1 1_99",
+				"parent": 3,
+				"position": [
+					-2.8,
+					3.55,
+					2.8
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					203
+				]
+			},
+			"203": {
+				"name": "Object_203",
+				"parent": 202,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 99,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"204": {
+				"name": "Parapet Finial 1 -1_100",
+				"parent": 3,
+				"position": [
+					2.8,
+					3.55,
+					-2.8
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					205
+				]
+			},
+			"205": {
+				"name": "Object_205",
+				"parent": 204,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 100,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"206": {
+				"name": "Parapet Finial 1 1_101",
+				"parent": 3,
+				"position": [
+					2.8,
+					3.55,
+					2.8
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					207
+				]
+			},
+			"207": {
+				"name": "Object_207",
+				"parent": 206,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 101,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"208": {
+				"name": "Parapet Finial Base -1 -1_102",
+				"parent": 3,
+				"position": [
+					-2.8,
+					3.33,
+					-2.8
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					209
+				]
+			},
+			"209": {
+				"name": "Object_209",
+				"parent": 208,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 102,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"210": {
+				"name": "Parapet Finial Base -1 1_103",
+				"parent": 3,
+				"position": [
+					-2.8,
+					3.33,
+					2.8
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					211
+				]
+			},
+			"211": {
+				"name": "Object_211",
+				"parent": 210,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 103,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"212": {
+				"name": "Parapet Finial Base 1 -1_104",
+				"parent": 3,
+				"position": [
+					2.8,
+					3.33,
+					-2.8
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					213
+				]
+			},
+			"213": {
+				"name": "Object_213",
+				"parent": 212,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 104,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"214": {
+				"name": "Parapet Finial Base 1 1_105",
+				"parent": 3,
+				"position": [
+					2.8,
+					3.33,
+					2.8
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					215
+				]
+			},
+			"215": {
+				"name": "Object_215",
+				"parent": 214,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 105,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"216": {
+				"name": "Pennant Finial_106",
+				"parent": 3,
+				"position": [
+					0,
+					7.73,
+					-1.68
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					217
+				]
+			},
+			"217": {
+				"name": "Object_217",
+				"parent": 216,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 106,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"218": {
+				"name": "Pennant Pole_107",
+				"parent": 3,
+				"position": [
+					0,
+					6.38,
+					-1.68
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					219
+				]
+			},
+			"219": {
+				"name": "Object_219",
+				"parent": 218,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 107,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"220": {
+				"name": "Pennant Pole Collar_108",
+				"parent": 3,
+				"position": [
+					0,
+					5.32,
+					-1.68
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					221
+				]
+			},
+			"221": {
+				"name": "Object_221",
+				"parent": 220,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 108,
+						"materials": [
+							"Dark_Roof_Trim"
+						]
+					}
+				}
+			},
+			"222": {
+				"name": "Pennant Spark_109",
+				"parent": 3,
+				"position": [
+					0,
+					7.96,
+					-1.68
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					223
+				]
+			},
+			"223": {
+				"name": "Object_223",
+				"parent": 222,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 109,
+						"materials": [
+							"Torch_Flame"
+						]
+					}
+				}
+			},
+			"224": {
+				"name": "Red Pennant_110",
+				"parent": 3,
+				"position": [
+					0,
+					8.08072,
+					-1.57686
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					225
+				]
+			},
+			"225": {
+				"name": "Object_225",
+				"parent": 224,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 110,
+						"materials": [
+							"RedPennant"
+						]
+					}
+				}
+			},
+			"226": {
+				"name": "Right Masonry Band_111",
+				"parent": 3,
+				"position": [
+					2.84,
+					0.82,
+					0
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					227
+				]
+			},
+			"227": {
+				"name": "Object_227",
+				"parent": 226,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 111,
+						"materials": [
+							"Dark_Stone"
+						]
+					}
+				}
+			},
+			"228": {
+				"name": "Right Merlon 0_112",
+				"parent": 3,
+				"position": [
+					3.04,
+					3.48,
+					-2.3
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					229
+				]
+			},
+			"229": {
+				"name": "Object_229",
+				"parent": 228,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 112,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"230": {
+				"name": "Right Merlon 1_113",
+				"parent": 3,
+				"position": [
+					3.04,
+					3.48,
+					-1.59
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					231
+				]
+			},
+			"231": {
+				"name": "Object_231",
+				"parent": 230,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 113,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"232": {
+				"name": "Right Merlon 2_114",
+				"parent": 3,
+				"position": [
+					3.04,
+					3.48,
+					-0.88
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					233
+				]
+			},
+			"233": {
+				"name": "Object_233",
+				"parent": 232,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 114,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"234": {
+				"name": "Right Merlon 3_115",
+				"parent": 3,
+				"position": [
+					3.04,
+					3.48,
+					-0.17
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					235
+				]
+			},
+			"235": {
+				"name": "Object_235",
+				"parent": 234,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 115,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"236": {
+				"name": "Right Merlon 4_116",
+				"parent": 3,
+				"position": [
+					3.04,
+					3.48,
+					0.54
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					237
+				]
+			},
+			"237": {
+				"name": "Object_237",
+				"parent": 236,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 116,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"238": {
+				"name": "Right Merlon 5_117",
+				"parent": 3,
+				"position": [
+					3.04,
+					3.48,
+					1.25
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					239
+				]
+			},
+			"239": {
+				"name": "Object_239",
+				"parent": 238,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 117,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"240": {
+				"name": "Right Merlon 6_118",
+				"parent": 3,
+				"position": [
+					3.04,
+					3.48,
+					1.96
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					241
+				]
+			},
+			"241": {
+				"name": "Object_241",
+				"parent": 240,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 118,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"242": {
+				"name": "Right Merlon 7_119",
+				"parent": 3,
+				"position": [
+					3.04,
+					3.48,
+					2.67
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					243
+				]
+			},
+			"243": {
+				"name": "Object_243",
+				"parent": 242,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 119,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"244": {
+				"name": "Right Parapet_120",
+				"parent": 3,
+				"position": [
+					3.05,
+					3.02,
+					0
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					245
+				]
+			},
+			"245": {
+				"name": "Object_245",
+				"parent": 244,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 120,
+						"materials": [
+							"Warm_Stone"
+						]
+					}
+				}
+			},
+			"246": {
+				"name": "Right Torch Bowl_121",
+				"parent": 3,
+				"position": [
+					1.65,
+					2.02,
+					3.38
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					247
+				]
+			},
+			"247": {
+				"name": "Object_247",
+				"parent": 246,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 121,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"248": {
+				"name": "Right Torch Bracket_122",
+				"parent": 3,
+				"position": [
+					1.65,
+					1.12,
+					3.38
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					249
+				]
+			},
+			"249": {
+				"name": "Object_249",
+				"parent": 248,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 122,
+						"materials": [
+							"Gold_Emblem"
+						]
+					}
+				}
+			},
+			"250": {
+				"name": "Right Torch Flame_123",
+				"parent": 3,
+				"position": [
+					1.65,
+					2.36,
+					3.38
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					251
+				]
+			},
+			"251": {
+				"name": "Object_251",
+				"parent": 250,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 123,
+						"materials": [
+							"Torch_Flame"
+						]
+					}
+				}
+			},
+			"252": {
+				"name": "Right Torch Handle_124",
+				"parent": 3,
+				"position": [
+					1.65,
+					1.58,
+					3.38
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					253
+				]
+			},
+			"253": {
+				"name": "Object_253",
+				"parent": 252,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 124,
+						"materials": [
+							"Dark_Wood"
+						]
+					}
+				}
+			},
+			"254": {
+				"name": "Right Wall_125",
+				"parent": 3,
+				"position": [
+					2.82,
+					1.625,
+					0
+				],
+				"rotation": [
+					0,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					255
+				]
+			},
+			"255": {
+				"name": "Object_255",
+				"parent": 254,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 125,
+						"materials": [
+							"Light_Stone"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,79 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Fairy_Wishing_Well",
+					"index": 0,
+					"meshes": 11,
+					"skinned": false,
+					"vertices": 4891,
+					"triangles": 4968,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Stone",
+				"Timber",
+				"Boards",
+				"Shingle_Blue",
+				"Iron",
+				"Lantern_Glow",
+				"Mushroom_Red",
+				"Stem_Cream",
+				"Moss",
+				"Rope",
+				"Water_Glow"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Fairy_Wishing_Well",
+				"parent": -1,
+				"position": [
+					0,
+					0.106381,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Stone",
+							"Timber",
+							"Boards",
+							"Shingle_Blue",
+							"Iron",
+							"Lantern_Glow",
+							"Mushroom_Red",
+							"Stem_Cream",
+							"Moss",
+							"Rope",
+							"Water_Glow"
+						]
+					}
+				}
+			}
+		}
+	}
+}

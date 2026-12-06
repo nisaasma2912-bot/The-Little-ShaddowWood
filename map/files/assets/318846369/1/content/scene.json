@@ -1,0 +1,64 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Glow_Bulb_Tree",
+					"index": 0,
+					"meshes": 4,
+					"skinned": false,
+					"vertices": 4988,
+					"triangles": 8608,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Soil_Alien",
+				"Bark_Alien",
+				"Skin_Teal",
+				"Glow_Cyan"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Glow_Bulb_Tree",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Soil_Alien",
+							"Bark_Alien",
+							"Skin_Teal",
+							"Glow_Cyan"
+						]
+					}
+				}
+			}
+		}
+	}
+}

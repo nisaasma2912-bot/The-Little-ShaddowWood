@@ -1,0 +1,69 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Elven_Bridge",
+					"index": 0,
+					"meshes": 6,
+					"skinned": false,
+					"vertices": 23451,
+					"triangles": 20228,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Stone_Pale",
+				"Wood_Pale",
+				"Silver",
+				"Gold",
+				"Leaf",
+				"Vine"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Elven_Bridge",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Stone_Pale",
+							"Wood_Pale",
+							"Silver",
+							"Gold",
+							"Leaf",
+							"Vine"
+						]
+					}
+				}
+			}
+		}
+	}
+}

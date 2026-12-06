@@ -1,0 +1,79 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Moated_Castle",
+					"index": 0,
+					"meshes": 11,
+					"skinned": false,
+					"vertices": 18240,
+					"triangles": 20160,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Stone",
+				"Stone_Trim",
+				"Roof_Slate",
+				"Boards",
+				"Timber",
+				"Door_Wood",
+				"Iron",
+				"Void",
+				"Grass",
+				"Dirt",
+				"Water"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Moated_Castle",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Stone",
+							"Stone_Trim",
+							"Roof_Slate",
+							"Boards",
+							"Timber",
+							"Door_Wood",
+							"Iron",
+							"Void",
+							"Grass",
+							"Dirt",
+							"Water"
+						]
+					}
+				}
+			}
+		}
+	}
+}
